@@ -1,0 +1,15 @@
+[project]
+name = "academy-edstats"
+version = "0.1.0"
+description = "Analyse exploratoire des données éducatives EdStats pour Academy"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "ipykernel",
+    "ipython",
+    "jupyterlab",
+    "matplotlib",
+    "numpy",
+    "pandas>=2.2,<3",
+    "scipy",
+    "seaborn",
+]
